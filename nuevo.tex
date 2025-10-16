@@ -1,0 +1,57 @@
+\documentclass[a4paper,12pt]{article} % El tipo de documento con las opciones
+% Select T1 font encoding: suitable for Western European Latin scripts
+\usepackage[T1]{fontenc}
+% Un comentario en el preámbulo
+\begin{document}
+% Esto es un comentario
+\section{ DESCRIPCIÓN DEL PROBLEMA}
+
+
+Crearemos una aplicación que nos lleve a un formulario en el que se guardarán todos los datos en una base de datos conectada a la aplicación.
+La aplicación nos permitirá modificar/borrar/añadir/salir/buscar,nos permitirá ordenar los archivos y guardarlos en nuestra propia base de datos.
+
+
+\section{ REQUISITOS FUNCIONALES}
+
+\begin{itemize}
+    \item \textbf{añadir}: Que la aplicación pueda guardar los datos en la propia base de datos.
+    \item \textbf{alertas}: Que aparezcan mensajes de alerta como pregunta si estáseguro de una acción en la aplicación.
+    \item \textbf{borrado}: Capaz de borrar los datos que queramos de forma específica.
+    \item \textbf{salir}: Cuando le demos al botón de salida que nos deje fuera de la aplicación.
+\end{itemize}
+
+\section{ REQUISITOS NO FUNCIONALES}
+
+\begin{itemize}
+    \item \textbf{}: la interfaz está hecha para dispositivos android así que debe ser accesible desde teléfonos android 
+    \item \textbf{}: los datos deben guardarse como es debida en la base de datos de mongodb
+
+
+\end{itemize}
+
+\section{ CASOS DE USO}
+
+\begin{tabular}{l c}
+Casos de uso & Descripción \\
+\hline
+Iniciar sesón & Al entrrar verá que el menú de la aplicación con las opciones guardar/modificar/borrar/añadir/salir/buscar \\
+Imagenes & Indicando la funcionalidad de cada función \\
+añadir & Llevará al usuario a un formulario para añadir al nuevo personaje \\
+borrar & Habrá un bloque donde el usuario indicará el nombre del personaje que desea borrar \\
+\end{tabular}
+
+\section{ HISTORIAS DE USO}
+
+\begin{tabular}{l c}
+Como & Quiero & Para \\
+\hline
+Usuario & Registrar nuevo personaje & Sñadirlo a la base de datos \\
+Usuario & Borrar & Para no tener a un personaje que no quiere en la base de datos \\
+Usuario & Modificar & Para corregir posibles errores o simplemente actualizar información \\
+\end{tabular}
+
+
+\footnote{Presentación latex}.
+
+
+\end{document}
